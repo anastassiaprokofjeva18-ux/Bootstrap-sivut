@@ -19,7 +19,7 @@ p {
     line-height: 1.8;
 }
 
-/* NAVIGOINTI */
+
 
 .navbar {
     background-color: #64748b;
@@ -41,7 +41,7 @@ p {
     gap: 20px;
 }
 
-/* TAULUKKO */
+
 
 table {
     width: 80%;
@@ -69,7 +69,6 @@ td:first-child {
     text-align: center;
 }
 
-/* MOBIILI */
 
 @media (max-width: 768px) {
 

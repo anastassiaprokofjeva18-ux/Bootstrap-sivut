@@ -22,7 +22,7 @@ p {
 
 
 .navbar {
-    background-color: #64748b;
+    
     padding: 10px;
     
 }
@@ -39,11 +39,20 @@ p {
     border-radius: 50rem;
 }
 
+.navbar-collapse {
+    justify-content: center;
+}
 .navbar-nav {
     gap: 20px;
-    width: fit-content;
+    background-color: white;
+    border-radius: 40px;
+    padding: 10px 20px;
+   
 }
-
+.custom-navbar {
+    background-color: #163d69 !important;
+    padding: 15px;
+}
 
 
 table {

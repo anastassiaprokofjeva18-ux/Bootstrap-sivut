@@ -39,9 +39,7 @@ p {
     border-radius: 50rem;
 }
 
-.navbar-collapse {
-    justify-content: flex-start;
-}
+
 .navbar-nav {
     gap: 20px;
     background-color: white;

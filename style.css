@@ -24,7 +24,9 @@ p {
 .navbar {
     background-color: #64748b;
     padding: 10px;
+    
 }
+
 
 .nav-link {
     color: black !important;
@@ -39,6 +41,7 @@ p {
 
 .navbar-nav {
     gap: 20px;
+    width: fit-content;
 }
 
 

@@ -40,14 +40,14 @@ p {
 }
 
 .navbar-collapse {
-    justify-content: center;
+    justify-content: flex-start;
 }
 .navbar-nav {
     gap: 20px;
     background-color: white;
     border-radius: 40px;
     padding: 10px 20px;
-   
+    margin-left: 20px;
 }
 .custom-navbar {
     background-color: #163d69 !important;

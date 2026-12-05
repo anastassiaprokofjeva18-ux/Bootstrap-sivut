@@ -5,8 +5,17 @@ body {
 
 h1 {
     color: #163d69;
+    font-size: 3rem;
     margin-bottom: 30px;
-    text-align: center;
+    
+}
+ul {
+    margin-top: 20px;
+    padding-left: 30px;
+}
+
+li {
+    margin-bottom: 10px;
 }
 
 h2 {

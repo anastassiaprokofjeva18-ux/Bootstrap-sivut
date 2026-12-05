@@ -74,12 +74,15 @@ th,
 td {
     border: 1px solid #163d69;
     padding: 6px;
+    font-size: 18px;
 }
 
 th {
     background-color: #163d69;
     color: white;
-    text-align: left;
+    font-size: 20px;
+    text-align: center;
+
 }
 
 td:first-child {

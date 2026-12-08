@@ -40,6 +40,7 @@ p {
 .nav-link {
     color: black !important;
     padding: 8px 14px;
+    font-size: 1.1rem;
 }
 
 .nav-link:hover {
@@ -53,43 +54,71 @@ p {
     gap: 20px;
     background-color: white;
     border-radius: 50px;
-    padding: 15px 35px;
-    margin-left: 20px;
+    padding: 12px 35px;
+    margin-left: 0px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: fit-content;
 }
 .custom-navbar {
     background-color: #163d69 !important;
-    padding: 15px;
+    padding: 15px 0;
+    display: flex;
+    justify-content: center;
 }
 
+.container {
+    max-width: 1400px;
+}
 
 table {
-    width: 80%;
+    width: 100%;
+    max-width: 100%;
     margin: 0 auto 30px auto;
     background-color: white;
     border-collapse: collapse;
     border: 2px solid #163d69;
+    table-layout: fixed;
 }
+.table-responsive {
+    width: 100%
+    
+}
+
 
 th,
 td {
     border: 1px solid #163d69;
-    padding: 12px;
+    padding: 12px 15px;
     vertical-align: middle;
-    font-size: 1.2rem;
+    font-size: 1rem;
+    line-height: 1.5;
+    word-wrap: break-word
 }
 
 th {
     background-color: #163d69;
     color: white;
-    font-size: 20px;
+    font-size: 22px;
     text-align: center;
+    padding: 15px;
 
 }
 
+th:first-child {
+    width: 25%;
+    text-align: center;
+}
 td:first-child {
     font-weight: bold;
     color: #163d69;
-    text-align: center;
+    background-color: #f8f9fa;
+}
+th:last-child,
+td:last-child {
+    width: 75%;
+    text-align: left;
 }
 
 
@@ -99,9 +128,14 @@ td:first-child {
         padding: 10px;
     }
 
+    .custom-navbar {
+        padding: 10%;
+    }
     .navbar-nav {
+        background-color: transparent;
         flex-direction: column;
-        align-items: center;
+        padding: 0;
+        border-radius: 0;
         justify-content: center;
         gap: 5px;
         width: 100%;
@@ -109,8 +143,9 @@ td:first-child {
 
     .nav-link {
         text-align: center;
+        color: white !important;
         font-size: 14px;
-        padding: 4px 8px;
+        padding: 10px;
     }
 
     h1 {
@@ -129,4 +164,7 @@ td:first-child {
         width: 100%;
         font-size: 14px;
     }
+
 }
+
+

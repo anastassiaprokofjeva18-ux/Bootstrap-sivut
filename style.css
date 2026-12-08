@@ -63,9 +63,18 @@ p {
 }
 .custom-navbar {
     background-color: #163d69 !important;
-    padding: 15px 0;
+    padding: 10px 0;
+    min-height: 60px;
     display: flex;
     justify-content: center;
+}
+
+.navbar-toggler {
+    border-color: white;
+}
+
+.navbar-toggler-icon {
+    filter: invert(1);
 }
 
 .container {
@@ -125,46 +134,55 @@ td:last-child {
 @media (max-width: 768px) {
 
     body {
-        padding: 10px;
+        padding: 0;
     }
 
     .custom-navbar {
-        padding: 10%;
+        padding: 10px 0;
+        border-bottom: none;
     }
     .navbar-nav {
         background-color: transparent;
         flex-direction: column;
-        padding: 0;
+        padding: 15px 0;
         border-radius: 0;
         justify-content: center;
-        gap: 5px;
+        gap: 10px;
         width: 100%;
     }
 
     .nav-link {
         text-align: center;
-        color: white !important;
-        font-size: 14px;
-        padding: 10px;
+        color:white !important;
+        font-size: 16px;
+        padding: 12px;
+        transition: background-color 0.3s;
     }
 
-    h1 {
-        font-size: 2rem !important;
+    .nav-link:hover {
+        background-color: rgba(255, 255, 255, 0.1);
+        border-radius: 8px;
     }
 
-    h2 {
-        font-size: 1.5rem !important;
-    }
+   .navbar-toggler {
+    border: none;
+    padding: 10px;
+    font-size: 1.5rem;
+   }
 
-    p {
-        font-size: 14px;
-    }
+   .navbar-toggler {
+    border: none;
+    padding: 10px;
+    font-size: 1.5rem;
+   }
 
-    table {
-        width: 100%;
-        font-size: 14px;
-    }
+   .navbar-toggler:focus {
+    box-shadow: none;
+   }
 
+    h1 { font-size: 2rem !important; }
+    h2 { font-size: 1.5rem !important; }
+    p { font-size: 16px; }
 }
 
 
